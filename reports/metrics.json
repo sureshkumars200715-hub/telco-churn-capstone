@@ -1,0 +1,33 @@
+{
+  "model": "Gradient Boosting",
+  "test_roc_auc": 0.8442984835567957,
+  "test_pr_auc": 0.6609237785925597,
+  "test_churn_rate": 0.2654364797728886,
+  "at_default_0.5": {
+    "threshold": 0.5,
+    "precision": 0.6700680272108843,
+    "recall": 0.5267379679144385,
+    "f1": 0.5898203592814372,
+    "tp": 197,
+    "fp": 97,
+    "fn": 177,
+    "tn": 938,
+    "expected_cost": 982.0
+  },
+  "at_chosen_threshold": {
+    "threshold": 0.21,
+    "precision": 0.48615384615384616,
+    "recall": 0.8449197860962567,
+    "f1": 0.6171875,
+    "tp": 316,
+    "fp": 334,
+    "fn": 58,
+    "tn": 701,
+    "expected_cost": 624.0
+  },
+  "cost_if_no_one_flagged": 1870.0,
+  "assumed_cost_fn_fp": [
+    5.0,
+    1.0
+  ]
+}

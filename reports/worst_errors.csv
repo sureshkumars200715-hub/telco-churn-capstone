@@ -1,0 +1,21 @@
+customerID,tenure,Contract,InternetService,PaymentMethod,MonthlyCharges,proba,y_true,kind
+8580-QVLOC,72,Two year,DSL,Credit card (automatic),92.45,0.0031218908296737,1,most confident miss
+3400-ESFUW,55,Two year,DSL,Bank transfer (automatic),57.55,0.0155464641092076,1,most confident miss
+1218-VKFPE,12,Month-to-month,No,Mailed check,19.0,0.0157613922562475,1,most confident miss
+6598-RFFVI,2,One year,No,Credit card (automatic),19.3,0.0261980285952646,1,most confident miss
+3705-PSNGL,45,One year,No,Electronic check,20.4,0.029829988502845,1,most confident miss
+4541-RMRLG,7,Month-to-month,No,Electronic check,19.25,0.0308313472985436,1,most confident miss
+9412-ARGBX,48,Two year,Fiber optic,Mailed check,95.5,0.0334476568819471,1,most confident miss
+4946-EDSEW,11,Month-to-month,No,Mailed check,19.25,0.0354288560393057,1,most confident miss
+9025-ZRPVR,9,Month-to-month,No,Mailed check,18.95,0.0373593104271238,1,most confident miss
+8869-TORSS,48,One year,DSL,Credit card (automatic),60.35,0.0379715129527889,1,most confident miss
+2254-DLXRI,1,Month-to-month,Fiber optic,Mailed check,79.15,0.8720405361596281,0,most confident false alarm
+1628-BIZYP,1,Month-to-month,Fiber optic,Electronic check,85.0,0.859007756496913,0,most confident false alarm
+2545-EBUPK,2,Month-to-month,Fiber optic,Electronic check,84.05,0.8458983928470936,0,most confident false alarm
+8161-QYMTT,7,Month-to-month,Fiber optic,Electronic check,94.1,0.8414061477099232,0,most confident false alarm
+4927-WWOOZ,2,Month-to-month,Fiber optic,Electronic check,91.45,0.8401420396695065,0,most confident false alarm
+8775-ERLNB,1,Month-to-month,Fiber optic,Electronic check,74.3,0.836303753910818,0,most confident false alarm
+5542-TBBWB,1,Month-to-month,Fiber optic,Electronic check,69.9,0.8238539979259902,0,most confident false alarm
+6630-UJZMY,4,Month-to-month,Fiber optic,Electronic check,83.25,0.8199161621818343,0,most confident false alarm
+4445-ZJNMU,9,Month-to-month,Fiber optic,Credit card (automatic),99.3,0.8184914557156318,0,most confident false alarm
+8739-XNIKG,5,Month-to-month,Fiber optic,Electronic check,84.0,0.8136853301459301,0,most confident false alarm
